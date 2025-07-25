@@ -1,0 +1,27 @@
+This is mostly a page to house the components needed for the profile page. The important components on this page currently are the Profile Icon and the SettingsWheel
+
+# Features
+
+## Profile Icon
+This currently opens a modal when pressed but no functionality is implemented for setting up the icon or change the icon.
+
+## Settings Wheel
+The settings wheel is a modal that appears on the right side and houses the tabs that control the user settings and stats.
+
+renderMore()
+Houses the icon for the settings wheel when it is displaying on the profile page
+
+openSidebar()
+Controls animating sideBarTranslateX to bring the modal on screen
+
+closeSidebar()
+Controls animating sideBarTranslateX to bring the modal off screen
+
+renderSidebar()
+Houses the sidebar itself as well as the input fields within them 
+This includes 
+-Settings Wheel Icon
+-UserSettingsTab
+-UserStatsTab
+-UserGoalsTab
+
