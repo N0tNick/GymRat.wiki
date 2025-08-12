@@ -1,4 +1,3 @@
-# Home Page
 
 This screen functions through `HomeScreen()`. Being the first page users see upon logging in, it showcases the users current daily tasks, any logged nutrition, and a weekly calendar to showcase any previous logged days.
 
