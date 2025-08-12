@@ -13,7 +13,7 @@ This function calls the database to load any totals of the inputted date for the
 
 ### Daily Tasks
 
-Displays the users daily tasks by first requesting access to the users Calendar data. This functions both on IOS and Android to take any data within the users primary calendar app, store them in a constant labelled todaysEvents, and display the title of the task as well as the time of the task within the table. This feature streamlines the user experience so they can stay on top of their daily goals.
+Displays the users daily tasks by first requesting access to the users Calendar data through `expo-calendar` and the request `Calendar.requestCalendarPermissionsAsync()`. This functions both on IOS and Android to take any data within the users primary calendar app, store them in a constant labelled todaysEvents, and display the title of the task as well as the time of the task within the table. This feature streamlines the user experience so they can stay on top of their daily goals.
 
 ### Nutrition Rundown
 
