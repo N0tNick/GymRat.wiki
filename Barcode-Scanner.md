@@ -1,4 +1,3 @@
-# Barcode Scanner
 
 This screen functions through `BarcodeScannerScreen()`. Allowing users to scan product barcodes to retrieve nutritional information from the FatSecret API and add it to their daily nutrition log.
 
