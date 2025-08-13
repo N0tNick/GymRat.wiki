@@ -25,3 +25,14 @@ This includes
 -UserStatsTab
 -UserGoalsTab
 
+TopTab()
+This TopTab was imported from kitten components UI, it's broken into
+<TabView> - container for the tabs
+    <Tab> - the tabs themselves
+          <Layout> - the view for the tabs
+
+Calendar()
+This was imported directly from 'react-native'calendars'
+Documentation can be found here: https://wix.github.io/react-native-calendars/docs/Components/Calendar
+
+
