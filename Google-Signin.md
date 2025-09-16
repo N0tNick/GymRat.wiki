@@ -1,0 +1,5 @@
+Google Signin functions through `useGoogleSignIn()` which prompts the user (Android only at the moment) after pressing the Sign/Log in with Google button on either the Registration or Login pages to select a google account to login with. This prompt is brought up using the package `@react-native-google-signin/google-signin`'s feature `GoogleSignin.signIn()`.
+
+Upon selecting a Google account to login with, if the user is creating a new account with the google account chosen it will prompt the user to accept GymRat's access to their email for storing in the Firebase database. This will keep track of the user's credentials securely by using Firebases custom password hasher which will hash the ID token that is received from google upon successfully signing in with a Google account.
+
+If the user has a previously created Google account the user will be redirected to their homepage after their ID token is verified with one already existing in Firebase. Persistent login also exists for Google Signin users.
