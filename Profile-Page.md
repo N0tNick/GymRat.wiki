@@ -18,13 +18,13 @@ closeSidebar()
 Controls animating sideBarTranslateX to bring the modal off screen
 
 renderSidebar()
-Houses the sidebar itself as well as the input fields within them 
-This includes 
--Settings Wheel Icon
--UserSettingsTab
--UserStatsTab
--UserGoalsTab
--User Sign Out button
+Houses the sidebar itself as well as the input fields within them <br />
+This includes <br />
+-Settings Wheel Icon<br />
+-UserSettingsTab<br />
+-UserStatsTab<br />
+-UserGoalsTab<br />
+-User Sign Out button<br />
 
 TopTab()
 This TopTab was imported from kitten components UI, it's broken into
