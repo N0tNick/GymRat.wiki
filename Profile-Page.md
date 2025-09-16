@@ -24,6 +24,7 @@ This includes
 -UserSettingsTab
 -UserStatsTab
 -UserGoalsTab
+-User Sign Out button
 
 TopTab()
 This TopTab was imported from kitten components UI, it's broken into
