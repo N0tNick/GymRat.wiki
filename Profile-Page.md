@@ -26,14 +26,23 @@ This includes <br />
 -UserGoalsTab<br />
 -User Sign Out button<br />
 
-TopTab()
-This TopTab was imported from kitten components UI, it's broken into
-<TabView> - container for the tabs
-    <Tab> - the tabs themselves
-          <Layout> - the view for the tabs
 
-Calendar()
+## TopTab()
+The toptab is imported from a component package called UI Kitten, to initialize it use 
+
+<TabView> //Component to initialize the top tab with
+    <Tab> //Creates each individual tab inside the <TabView> wrapper
+        <Layout> //Works like a View component
+            ...your code
+        <Layout>
+    <Tab>
+<TabView>
+
+
+## Calendar()
 This was imported directly from 'react-native'calendars'
 Documentation can be found here: https://wix.github.io/react-native-calendars/docs/Components/Calendar
+
+
 
 
