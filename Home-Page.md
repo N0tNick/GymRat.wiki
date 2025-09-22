@@ -21,7 +21,7 @@ Uses the values of the users dailyTotals from progressing through the nutrition 
 
 ### Weekly Calendar
 
-The weekly calendar shows interactable days, matching to the days of the week and their correct dates, that when tapped will display any previously logged food for that day in the week. If data was logged on a day the calendar will also show an indicator for the user to see that they did log nutrition on that day. If no food was logged on a day, the indicator will not be visible as well as tapping on a day will show a message displaying "Nothing logged this day".
+The weekly calendar shows interactable days, matching to the days of the week and their correct dates, that when tapped will display any previously logged food or workout for that day in the week. If data was logged on a day the calendar will also show an indicator (green dot) for the user to see that they did log nutrition or a workout (red dot) on that day. If no food was logged on a day, the indicator will not be visible as well as tapping on a day will show a message displaying "No food logged this day". Similarly, if a workout was not logged or finished on a day, it will display "No workout logged today."
 
 ### Nutrition Summary
 
