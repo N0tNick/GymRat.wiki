@@ -47,6 +47,28 @@ The toptab is imported from a component package called UI Kitten, to initialize 
 This was imported directly from 'react-native'calendars'
 Documentation can be found here: https://wix.github.io/react-native-calendars/docs/Components/Calendar
 
+** Modals & Touchables()
+The different modals opened in the body tab
+```
+export const ExmpModal = ({ isVisible, onClose}) => {
+    return (
+        <Modal>
+        
+        <Modal>
+    )
+} 
+```
 
+isVisible and onClose are included are constraints so when they're imported into the toptab page they can be opened independently from each other
 
+*** Modals for the question marks
+-QuestionModal1 -For BodyFat
+-QuestionModal2 -For BMI
+-QuestionModal3 -For BMR
+
+*** Modals for inputting values
+-WeightTouchable
+-GoalWeightTouchable
+-BodyFatTouchable
+-BMRTouchable
 
