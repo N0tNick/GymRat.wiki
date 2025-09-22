@@ -1,4 +1,4 @@
-This screen functions through `WorkoutScreen()`. Allowing users to access the extensive list of exercises and create workout templates.
+This screen functions through `WorkoutScreen()`. Allowing users to access the extensive list of exercises, create workout templates, create custom exercises, and start workouts.
 ## `workout.jsx` Function List
 ### `renderItem = ({ item })` (exercise list)
 Helper function that renders each item within the `FlatList` component of the exercise list modal. This function grabs the data from `exercises.json` and `schema.json` and renders each exercise as an item within the exercise list.
@@ -15,3 +15,21 @@ Handles the displaying and changing of the individual sets of a workout template
 Handles the feature of adding sets of an exercise within a users template creation.
 ### `renderItem = ({ item })` (template creation)
 Helper function that renders each exercise within the `FlatList` component of the template creation screen.
+## `ongoingWorkout.jsx` 
+This file keeps track of if a there is an ongoing workout. Specifically, it saves a boolean value (`isOngoingWorkout`) and the specefic workout template of the ongoing workout.
+## `WorkoutModal.jsx` (Component)
+`WorkoutModal` is a component that takes a state variable and its setState (`workoutModal` and `setWorkoutModal`), the workout `template` of the ongoing workout, and a `finishWorkout` function that executes when the user finishes a workout.
+### `WorkoutModal` Function List
+### `startStopwatch`, `pauseStopwatch`, `resetStopwatch`
+These functions start, pause, and resets the workout timer.
+### `handleSetChange = (exerciseIdx, setIdx, field, value)`
+This is a heper function used by the renderItem that updates the weight and rep values inputted by a user during an ongoing workout.
+### `renderItem = ({ item, index: exerciseIdx })`
+This renderItem used by a `FlatList` renders the exercises and sets from the workout template
+### `saveUpdatedWorkout = async ()`
+Overrides the workout template with the updated values from a workout
+## `exerciseCreationModal.jsx` (Component)
+This modal is where the user can create custom exercises. Takes in a state variable and its setState (`visibility` and `setVisibility`).
+### `exerciseCreationModal.jsx` Function List
+### saveExercise = async ()
+Saves the user created exercise to the local database when the user finishes creating their custom exercise.
