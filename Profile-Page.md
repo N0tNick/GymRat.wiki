@@ -61,12 +61,12 @@ export const ExmpModal = ({ isVisible, onClose}) => {
 
 isVisible and onClose are included are constraints so when they're imported into the toptab page they can be opened independently from each other
 
-*** Modals for the question marks
+### Modals for the question marks
 -QuestionModal1 -For BodyFat
 -QuestionModal2 -For BMI
 -QuestionModal3 -For BMR
 
-*** Modals for inputting values
+### Modals for inputting values
 -WeightTouchable
 -GoalWeightTouchable
 -BodyFatTouchable
