@@ -1,1 +1,5 @@
 Jim Rat is the apps mascot. He displays messages to the user based on the values the user has logged for a day. Examples being without any food or workouts logged, Jim Rat will suggest to log a food or start a workout while also prompting the user with a button which redirects them to the necessary page. If food is logged but goals are not met, Jim Rat will suggest eating certain foods to fulfill those goals. For example, if you have a high amount of carbohydrates but low protein, Jim Rat will recommend to log a protein rich food. If all goals are filled, Jim rat will simply congratulate you and encourage the user to continue logging.
+
+## streak.jsx
+
+Keeps track of user's consecutive days on the app. The `current_streak` and `best_streak` are saved to preserve the progression feature with Jim Rat art. `last_open_date` is also saved to make sure the user opened the app the day before and the day of. If not, then gym streak will reset to 0.
