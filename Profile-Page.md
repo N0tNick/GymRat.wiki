@@ -51,8 +51,12 @@ Documentation can be found here: https://wix.github.io/react-native-calendars/do
 This was created using a package from 'react-native-gifted-charts'
 ### fetchWeightHistory()
 -The weight history is fetched and filtered to only grab the weights logged this week.
--.filter() : using a defined start and end of week date, only values on and within those two are used
--.map(): the date and weight are mapped to a new array as { value: weight, label: date } 
+```
+.filter()
+    -using a defined start and end of week date, only values on and within those two are used
+.map():
+    -the date and weight are mapped to a new array as { value: weight, label: date } 
+``
 ## Modals & Touchables
 The different modals opened in the body tab
 ```
