@@ -30,8 +30,6 @@ This includes <br />
 ## TopTab()
 The toptab is imported from a component package called UI Kitten, to initialize it use 
 
-
-
 ```
 <TabView> //Component to initialize the top tab with
     <Tab> //Creates each individual tab inside the <TabView> wrapper
@@ -43,11 +41,19 @@ The toptab is imported from a component package called UI Kitten, to initialize 
 ```
 
 
-## Calendar()
+## Calendar
 This was imported directly from 'react-native'calendars'
 Documentation can be found here: https://wix.github.io/react-native-calendars/docs/Components/Calendar
+# onPress(() => {})
+-upon pressing a day on the calendar the workout and food inputs logged are fetched and displayed in a modal
 
-** Modals & Touchables()
+## weightHistoryLineChart
+This was created using a package from 'react-native-gifted-charts'
+# fetchWeightHistory()
+-The weight history is fetched and filtered to only grab the weights logged this week.
+-.filter() : using a defined start and end of week date, only values on and within those two are used
+-.map(): the date and weight are mapped to a new array as { value: weight, label: date } 
+## Modals & Touchables
 The different modals opened in the body tab
 ```
 export const ExmpModal = ({ isVisible, onClose}) => {
