@@ -56,10 +56,10 @@ This was created using a package from 'react-native-gifted-charts'
     -using a defined start and end of week date, only values on and within those two are used
 .map():
     -the date and weight are mapped to a new array as { value: weight, label: date } 
-``
-## Modals & Touchables
-The different modals opened in the body tab
 ```
+## Modals & Touchables
+```
+The different modals opened in the body tab
 export const ExmpModal = ({ isVisible, onClose}) => {
     return (
         <Modal>
