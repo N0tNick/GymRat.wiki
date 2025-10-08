@@ -44,7 +44,7 @@ The toptab is imported from a component package called UI Kitten, to initialize 
 ## Calendar
 This was imported directly from 'react-native'calendars'
 Documentation can be found here: https://wix.github.io/react-native-calendars/docs/Components/Calendar
-# onPress(() => {})
+### onPress(() => {})
 -upon pressing a day on the calendar the workout and food inputs logged are fetched and displayed in a modal
 
 ## weightHistoryLineChart
