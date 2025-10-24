@@ -6,7 +6,7 @@ This is mostly a page to house the components needed for the profile page. The i
 This currently opens a modal when pressed but no functionality is implemented for setting up the icon or change the icon.
 
 ## Settings Wheel
-The settings wheel is a modal that appears on the right side and houses the tabs that control the user settings and stats.
+The settings wheel is a modal that contains general user settings and account buttons
 
 renderMore()
 Houses the icon for the settings wheel when it is displaying on the profile page
@@ -16,6 +16,15 @@ Controls animating sideBarTranslateX to bring the modal on screen
 
 closeSidebar()
 Controls animating sideBarTranslateX to bring the modal off screen
+
+passResetModal()
+view containing input fields to enter old and new pass and to call the password reset function
+
+accountModal()
+the view for the buttons pertaining to the user's account, those being 
+* Log out
+* Delete account
+* Re-do onboarding
 
 renderSidebar()
 Houses the sidebar itself as well as the input fields within them <br />
