@@ -18,13 +18,14 @@ then runs through each collection checking if an entry in the firebase exists in
 Example usage:
 
 ```
-case 'customExercises': {
-            const exists = await db.getFirstAsync(
-              'SELECT id FROM customExercises WHERE name = ? AND user_id = ?',
-              [data.name, userId]
-            );
-            if (!exists) { .... add it }
+for (const col of collectionsToSync) {
+    case 'customExercises': {
+        const exists = await db.getFirstAsync(
+        'SELECT id FROM customExercises WHERE name = ? AND user_id = ?',
+         [data.name, userId]
+    );
+    if (!exists) { .... add it }
 
-for each case (table in firebase)
+for each collection (table in firebase)
 ```
 
