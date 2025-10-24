@@ -29,11 +29,11 @@ the view for the buttons pertaining to the user's account, those being
 renderSidebar()
 Houses the sidebar itself as well as the input fields within them <br />
 This includes <br />
--Settings Wheel Icon<br />
--UserSettingsTab<br />
--UserStatsTab<br />
--UserGoalsTab<br />
--User Sign Out button<br />
+* Settings Wheel Icon<br />
+* UserSettingsTab<br />
+* UserStatsTab<br />
+* UserGoalsTab<br />
+* User Sign Out button<br />
 
 
 ## TopTab()
@@ -55,6 +55,10 @@ This was imported directly from 'react-native'calendars'
 Documentation can be found here: https://wix.github.io/react-native-calendars/docs/Components/Calendar
 ### onPress(() => {})
 -upon pressing a day on the calendar the workout and food inputs logged are fetched and displayed in a modal
+
+##Exercise Goals
+This code was re-used from the exercise list that appears on the workout page. The difference in this is that whenever an exercise is clicked
+a new modal appears to log weight and reps for that specific exercise.
 
 ## weightHistoryLineChart
 This was created using a package from 'react-native-gifted-charts'
