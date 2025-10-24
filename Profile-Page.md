@@ -56,12 +56,13 @@ Documentation can be found here: https://wix.github.io/react-native-calendars/do
 ### onPress(() => {})
 -upon pressing a day on the calendar the workout and food inputs logged are fetched and displayed in a modal
 
-##Exercise Goals
+## Exercise Goals
 This code was re-used from the exercise list that appears on the workout page. The difference in this is that whenever an exercise is clicked
 a new modal appears to log weight and reps for that specific exercise.
 
 ## weightHistoryLineChart
 This was created using a package from 'react-native-gifted-charts'
+
 ### fetchWeightHistory()
 -The weight history is fetched and filtered to only grab the weights logged this week.
 ```
