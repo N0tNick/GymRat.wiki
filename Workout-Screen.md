@@ -1,4 +1,4 @@
-This screen functions through `WorkoutScreen()`. Allowing users to access the extensive list of exercises, create workout templates, create custom exercises, and start workouts.
+This screen functions through `WorkoutScreen()`. Allowing users to access the extensive list of exercises, create and edit workout templates, create custom exercises, and start workouts.
 ## `workout.jsx` Function List
 ### `renderItem = ({ item })` (exercise list)
 Helper function that renders each item within the `FlatList` component of the exercise list modal. This function grabs the data from `exercises.json` and `schema.json` and renders each exercise as an item within the exercise list.
@@ -38,5 +38,22 @@ Overrides the workout template with the updated values from a workout
 ## `exerciseCreationModal.jsx` (Component)
 This modal is where the user can create custom exercises. Takes in a state variable and its setState (`visibility` and `setVisibility`).
 ### `exerciseCreationModal.jsx` Function List
-### saveExercise = async ()
+### `saveExercise = async ()`
 Saves the user created exercise to the local database when the user finishes creating their custom exercise.
+
+## `editTemplate.jsx`
+The `editTemplate` screen is where the user edits their workout template (obviously). After the user finishes editing their template, their changes will overwrite the secificed template within the database.
+### `editTemplate.jsx` Function List
+### `saveUpdatedWorkout = async ()`
+This function creates combines all workout changes into a `newTemplateObj` and saves that object to the database with the original template id.
+### `updateWorkoutTemplateInFirestore = async (userId, name, updatedExercises)`
+Helper function that takes in the userId, new template name, and the new template data, and saves the edited template to firebase.
+### `deleteExercise = (exercise)`
+This function takes in the exercise object to be deleted from the workout template. It searches the list of exercises being rendered within the list and once the desired exercise is found, it is deleted.
+### `handleAddSets = (exerciseId)`
+Updates the rendered and unrendered exercises by searching for the exercise specific to add a set to that exercise.
+### `handleWeightInput = (newWeight, exerciseId, setIndex)` and `handleRepsInput = (newReps, exerciseId, setIndex)`
+Similar to the previous function, these update the unrendered updated exercise array with the new sets and reps inputted by the user.
+### `renderItem = ({ item, drag })`
+This function is responsible for rendering each exercise on the screen.
+
