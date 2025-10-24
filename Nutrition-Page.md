@@ -6,7 +6,7 @@ This page houses alternative displays for showing user's current daily nutrition
 This allows the user to switch between different displays when button is enabled. By calling `{viewMode === 'bars/macros/pie' &&...` the display will change from below the title of the screen to one of three display: Progress Bars, Macros, or Pie Charts
 
 ## `progressBar`
-The `total.Calories` are made by calling the database and grabbing and summing all calories in daily nutrition and using these values to create a progress bar that uses `totalCalories` / `cals` that was calculated on the nutrition splash screen. The total protein, carbs, and fats is inputted and computes the according percentage of grams per macro in accordance to the users total calories. 
+The `total.Calories` are made by calling the database and grabbing and summing all calories in daily nutrition and using these values to create a progress bar that uses `totalCalories` / `cals` that was calculated on the nutrition splash screen. The total protein, carbs, and fats is inputted and computes the according percentage of grams per macro in accordance to the users total calories. Below the 4 main nutrients are the progress bars for all minerals and vitamins when the 'see more' button is toggled. 
 
 ## `macros`
 Simply displays the totals of the user's Calories, Protein, Cars, Fats, and Sugars for the day. 
