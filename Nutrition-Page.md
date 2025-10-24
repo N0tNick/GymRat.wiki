@@ -19,7 +19,10 @@ The functions `arcPath` and `PieChart` are called to set up how the pie chart wi
 This function is called when the Add Food button is pressed on the modal on bottom right of the screen. This modal pulls up a text input field for the Food Name and then an Add Value button. This modal contains a series of drop downs for nutrition values. Whatever values arent specified in these drop downs are inputted as zero into `dailyLog` and `historyLog` for later use. 
 
 ## `historyLog`
-The database table historyLog is called to pull food items that the user has previously inputted through `barcodeScanner` or `saveMaunalEntry` and sorts these foods by date inputted. Within the modal that is pulled up upon pressing the button on the bottom left of the screen are cards that display the previously logged foods as well as the calories, protein, and carbs that correspond with it.
+The database table historyLog is called to pull food items that the user has previously inputted through `barcodeScanner` or `saveMaunalEntry` and sorts these foods by date inputted. Within the modal that is pulled up upon pressing the button on the bottom left of the screen are cards that display the previously logged foods as well as the calories, protein, and carbs that correspond with it. 
+
+## `foodhistorydetails`
+When food history cards are pressed, a modal will appear showing every nutrient value that was logged for that food item. This includes all val ues scanned by barcode and custom foods in an organized format with "Main Nutrients", "Minerals", and "Vitamins".
 
 ## `clearDailyIfNeeded`
 This is called every new day that the user logs into he app. When called, `dailyLog` will be cleared. This acts as a clear every 24hrs for daily trackers on nutrition and home screen. 
